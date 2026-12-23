@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.c5ha2ng_ux.parkgolfscorecard",
+        "sha256_cert_fingerprints": ["2C:00:F1:C5:CE:79:F4:D5:72:92:8F:21:FB:48:CA:8E:2D:F7:76:62:40:84:59:4C:5E:67:9A:74:A5:A8:1B:23"]
+      }
+    }]
