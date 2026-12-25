@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.c5ha2ng_ux.parkgolfscorecard",
-        "sha256_cert_fingerprints": ["2C:00:F1:C5:CE:79:F4:D5:72:92:8F:21:FB:48:CA:8E:2D:F7:76:62:40:84:59:4C:5E:67:9A:74:A5:A8:1B:23"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.c5ha2ng_ux.parkgolfscorecard",
+      "sha256_cert_fingerprints": [
+        "8D:3A:39:6B:27:FE:1D:38:79:AF:2F:05:02:19:9E:AB:D7:39:DF:CD:48:15:DE:34:B7:E1:BA:54:C0:91:97:6A",
+        "2C:00:F1:C5:CE:79:F4:D5:72:92:8F:21:FB:48:CA:8E:2D:F7:76:62:40:84:59:4C:5E:67:9A:74:A5:A8:1B:23"
+      ]
+    }
+  }
+]
